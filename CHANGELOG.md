@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/ken109/linear/compare/v0.8.0...v0.8.1) (2026-12-16)
+
+
+### Documentation
+
+* **agents:** keep this repository's working rules in .claude/rules/working-rules.md ([46b75f5](https://github.com/ken109/linear/commit/46b75f5797cda3966cd823096408de491a0b7569))
+
 ## [0.8.0](https://github.com/ken109/linear/compare/v0.7.0...v0.8.0) (2026-11-19)
 
 
